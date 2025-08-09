@@ -1,0 +1,11 @@
+C:\Users\USER\source\repos\Sanchez\SampleProgramDelegate\SampleProgramDelegate\bin\Debug\SampleProgramDelegate.exe.config
+C:\Users\USER\source\repos\Sanchez\SampleProgramDelegate\SampleProgramDelegate\bin\Debug\SampleProgramDelegate.exe
+C:\Users\USER\source\repos\Sanchez\SampleProgramDelegate\SampleProgramDelegate\bin\Debug\SampleProgramDelegate.pdb
+C:\Users\USER\source\repos\Sanchez\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\SampleProgramDelegate.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\Sanchez\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\SampleProgramDelegate.Form1.resources
+C:\Users\USER\source\repos\Sanchez\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\SampleProgramDelegate.Properties.Resources.resources
+C:\Users\USER\source\repos\Sanchez\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\SampleProgramDelegate.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\Sanchez\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\SampleProgramDelegate.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Sanchez\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\SampleProgramDelegate.exe
+C:\Users\USER\source\repos\Sanchez\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\SampleProgramDelegate.pdb
+C:\Users\USER\source\repos\Sanchez\SampleProgramDelegate\SampleProgramDelegate\obj\Debug\SampleProgramDelegate.exe.config
